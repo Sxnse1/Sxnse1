@@ -1,16 +1,20 @@
-## Hi there 👋
+### 👋 ¡Hola! Soy César Alejandro Dávila Reyna
 
-<!--
-**Sxnse1/Sxnse1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy estudiante de Ingeniería en Sistemas y desarrollador apasionado por el backend, con experiencia en Node.js, Express y MongoDB. Actualmente estoy trabajando en una plataforma de cursos online como proyecto de titulación.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tecnologías que uso
+
+- JavaScript, Node.js, Express
+- SQL Server
+- HTML, CSS, Handlebars
+- Git y GitHub
+
+---
+
+### 📫 Contacto
+
+- Email: cesardavila1937@gmail.com
+- LinkedIn: [linkedin.com/in/tuusuario](https://linkedin.com/in/tuusuario)
+
