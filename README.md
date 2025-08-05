@@ -16,5 +16,5 @@ Soy estudiante de Ingeniería en Sistemas y desarrollador apasionado por el back
 ### 📫 Contacto
 
 - Email: cesardavila1937@gmail.com
-- LinkedIn: [linkedin.com/in/tuusuario](https://linkedin.com/in/tuusuario)
+- LinkedIn: https://www.linkedin.com/in/c%C3%A9sar-alejandro-d%C3%A1vila-reyna-039ab824b/
 
