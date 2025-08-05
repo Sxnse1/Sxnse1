@@ -1,6 +1,6 @@
 ### 👋 ¡Hola! Soy César Alejandro Dávila Reyna
 
-Soy estudiante de Ingeniería en Sistemas y desarrollador apasionado por el backend, con experiencia en Node.js, Express y MongoDB. Actualmente estoy trabajando en una plataforma de cursos online como proyecto de titulación.
+Soy estudiante de Ingeniería en Sistemas y desarrollador apasionado por el backend, con experiencia en Node.js, Express y SQL Server. Actualmente estoy trabajando en una plataforma de cursos online como proyecto de titulación.
 
 ---
 
