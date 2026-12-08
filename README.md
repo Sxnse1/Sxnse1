@@ -1,20 +1,27 @@
-### 👋 ¡Hola! Soy César Alejandro Dávila Reyna
+# ¡Hola! Soy Alejandro Dávila 👋
 
-Soy estudiante de Ingeniería en Sistemas y desarrollador apasionado por el backend, con experiencia en Node.js, Express y SQL Server. Actualmente estoy trabajando en una plataforma de cursos online como proyecto de titulación.
+### Backend Developer | Node.js | TypeScript | PostgreSQL
 
----
+Desarrollador de software egresado de Ingeniería en Sistemas Computacionales y Electrónicos, enfocado en backend y desarrollo de aplicaciones empresariales.
 
-### 🛠 Tecnologías que uso
+Tengo experiencia desarrollando APIs REST, aplicaciones offline-first, sistemas de sincronización y soluciones con bases de datos relacionales.
 
-- JavaScript, Node.js, Express
-- SQL Server
-- HTML, CSS, Handlebars
-- Git y GitHub
+### 🛠 Tecnologías
 
----
+- **Lenguajes:** JavaScript, TypeScript, Java
+- **Backend:** Node.js, Express.js, REST APIs, WebSockets, JWT
+- **Bases de datos:** PostgreSQL, SQL Server, PL/pgSQL
+- **Frontend:** React, Next.js, Angular
+- **Herramientas:** Git, GitHub, Electron, Firebase, Supabase, Vercel
 
-### 📫 Contacto
+### 🚀 Proyectos destacados
 
+- **DESCONECTADO:** Punto de venta offline-first desarrollado con Electron, Node.js y SQL Server.
+- **StartEducation:** Plataforma educativa desarrollada con Node.js, Express y PostgreSQL.
+- **CryptoIA:** Plataforma de análisis de criptomonedas con Next.js, TypeScript y OpenAI.
+
+### 🌐 Contacto
+
+- Portafolio: https://portafolio.corestudio.com.mx/
+- LinkedIn: https://www.linkedin.com/in/césar-alejandro-dávila-reyna-039ab824b/
 - Email: cesardavila1937@gmail.com
-- LinkedIn: [linkedin.com/in/cesardavila](https://www.linkedin.com/in/c%C3%A9sar-alejandro-d%C3%A1vila-reyna-039ab824b/) 
-
